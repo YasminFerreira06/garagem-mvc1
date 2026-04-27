@@ -27,7 +27,43 @@
        </nav>
 
        <div class="sidebar-footer">
+       <span id="clock">--!--</span>
+       <small>Node.js + mysql + MVC</small>
+       </div>
         
+       <main class="content">
+        <header class="topbar">
+            <div>
+                <p class="eyebrow">Sistema de Garagem</p>
+                <h1>Clientes, Veículos, vagas e movimentações</h1>
+            </div>
+            <button id="btnAtualizar" class="btn secondary type="button>Atualizar dados</button>
+        </header>
+
+        <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+        <section id="dashboard" class="pahe-section active">
+            <div class="card-grid">
+                <article class="star-card">
+                    <span>clientes</span>
+                    <strong id="card-Clientes">0</strong>
+                    <small>Pessoas cadastradas</small>
+                    </article>
+                </article>
+                 <article class="star-card">
+                    <span>Veiculos</span>
+                    <strong id="card-Veiculos">0</strong>
+                    <small>Veiculos cadastradas</small>
+                    </article>
+                </aeticle>
+                     <article class="stat-card highlight">
+                    <span></span>
+                    <strong id="cardVeiculos">0</strong>
+                    <small>Veiculos cadastradas</small>
+                    </article>
+            </div>
+        </section>
+       </main>
        </div>
 </body>
 </html>

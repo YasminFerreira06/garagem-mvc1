@@ -5,19 +5,26 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Garagem MVC</title>
     <link rel="stylesheet" href="./css/styles.css">
+    <title>Garagem MVC</title>
 </head>
 <body>
     <header>
-        <h1>Sistema de garagem</h1>
-        <p>Clientes, Veículos, Vagas e movimentações</p>
-    </header>
-    <nav>
-        <button class="tab-btn" active data-tab="clientes">Clientes</button>
-        <button class="tab-btn" data-tab="veiculos">veiculos</button>
-        <button class="tab-btn" data-tab="vaga">Vaga</button>
-        <button class="tab-bnt" data-tab="movimentacoe">Movimentações</button>
-        
-    </nav>
+       <div class="app-shell">
+        <aside class="sidebar">
+            <div class="brand-icon">G</div>
+            <div>
+                <strong>Garagem MVC</strong>
+                <span>Controle de  estacionamento</span>
+            </div>
+        </div>
+       <!--Barra de navegação-->
+       <nav class="menu"aria-abel="Menu Principal">
+        <button  class="menu-item  active" data-section="dashboard">Dashboard</button>
+        <button  class="menu-item" data-section="clientes">Clientes</button>
+        <button  class="menu-item" data-section="veiculos">Veiculos</button>
+        <button  class="menu-item" data-section="vagas">Vagas</button>
+        <button  class="menu-item" data-section=mocimentacoes">movimentacoes</button>
+       </nav>
 
 </body>
 </html>
